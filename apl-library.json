@@ -1,0 +1,20 @@
+{
+  "name": "cogstack_model_gateway_client",
+  "package": "cogstack-model-gateway-client",
+  "version": "1.0.0",
+  "title": "مكتبة cogstack_model_gateway_client للغة APL",
+  "description": "مكتبة cogstack_model_gateway_client للغة APL. كلمات عربية للغة APL تلف حزمة cogstack_model_gateway_client.",
+  "entry": "cogstack_model_gateway_client_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cogstack-model-gateway-client"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cogstack_model_gateway_client"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cogstack_model_gateway_client"
+}
